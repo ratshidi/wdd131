@@ -1,11 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WDD 131</title>
+    <meta name="description"
+        content="WDD 131 - Dynamic Web Fundamentals - Paul Neo Ratshidi - course home page">
+    <meta name="author" content="Paul Neo Ratshidi">
+
+    <title>WDD 131 - Dynamic Web Fundamentals - Paul Neo Ratshidi</title>
+
+    <link rel="stylesheet" href="styles/base.css">
+    <script src="scripts/getdates.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="styles/base.css">
 </head>
+
 <body>
-    <h1> WDD 131 - Neo</h1>
+    <header>
+        <span id="course-title">WDD 131 - Dynamic Web Fundamentals</span>
+
+        <nav>
+            <a href="https://www.linkedin.com/in/paul-ratshidi-b709133b6/">LinkedIn</a>
+            <a href="https://byupw.instructure.com/">Canvas</a>
+            <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/4?lang=eng&id=p3#p3">
+                Scripture
+            </a>
+            <a href="#">Final Project</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Paul Neo Ratshidi</h1>
+
+        <section class="card">
+            <h2>About Me</h2>
+
+            <div class="about">
+                <p>
+                    My name is Paul Neo Ratshidi. I am from South Africa.
+                    I enjoy learning about technology and developing new
+                    programming and web development skills. I am currently
+                    studying web development and enjoy solving problems
+                    through coding.
+                </p>
+
+                <img src="images/profile.jpg"
+                    alt="Paul Neo Ratshidi">
+            </div>
+
+            <h3>Johannesburg, South Africa</h3>
+
+            <div class="country">
+                <figure>
+                    <img src="images/flag-of-south-africa.jpg"
+                        alt="Official flag of South Africa">
+                    <figcaption>
+                        South African Flag
+                    </figcaption>
+                </figure>
+
+                <p>
+                    South Africa is located at the southern tip of Africa.
+                    The country is known for its cultural diversity,
+                    beautiful landscapes, and rich history. It is home to
+                    many languages and diverse communities.
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Web Dev Resources</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.w3schools.com/">
+                        W3Schools
+                    </a>
+                </li>
+                <li>
+                    <a href="https://css-tricks.com/">
+                        CSS-Tricks
+                    </a>
+                </li>
+                <li>
+                    <a href="https://dev.to/">
+                        Dev Community
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy;<span id="currentyear"></span>
+             ϰ Paul Neo Ratshidi ϰ South Africa
+        </p>
+
+        <p id="lastModified"></p>
+    </footer>
 </body>
+
 </html>
