@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset ="UTF-8">
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name ="description" content=" Places i would like to visit in New Zealand"> 
+    <meta name="author" content="Paul Neo Ratshidi">
+    
+    <title>Places in New Zealand</title>
+    
+    <link rel="stylesheet" href="styles/place.css">
+    <script src="scripts/place.js" defer></script> 
+</head>
+
+<body>
+    <header>
+        <h1>New Zealand</h1>
+    </header>
+
+        <main>
+            <div class="hero">
+                <picture>
+                    <source media="(max-width: 600px)" srcset="images/sunset-queenstown-small.webp">
+                    <source media="(max-width: 1200px)" srcset="images/lake_snowy-mountains.webp">
+                    <img src="images/lake_pukaki.large.webp" alt="New Zealand's beautiful scenery" width="1500" height="750">
+                </picture>
+            </div>
+        </main>    
+        
+            <section class="data">
+            
+                <div class="data-info">
+                    <h2>Data</h2>
+
+                    <p><strong>Area:</strong> 268,021 km²</p>
+                    <p><strong>Population:</strong> 5.3 million</p>
+                    <p><strong>Capital:</strong> Wellington</p>
+                    <p><strong>Languages:</strong> English, Māori, New Zealand Sign Language</p>
+                    <p><strong>Currency:</strong> New Zealand Dollar (NZD)</p>
+                    <p><strong>Time Zone:</strong> UTC+12:00</p>
+                    <p><strong>Calling Code:</strong> +64</p>
+                    <p><strong>Internet TLD:</strong> .nz</p>
+                </div>
+            </section>
+
+            <section class="weather">
+                <h2>Weather</h2>    
+                
+                <div class="emoticon">
+                    <img src="images/partly_cloudy_day_24dp.svg" alt="Partly cloudy weather emoticon" width="100" height="100">
+                </div>
+
+                <div class="weather-info">
+                    <p><strong>Temperature:</strong> <span id="temperature">8</span>°C</p>
+                    <p><strong>Conditions:</strong> Partly cloudy</p>
+                    <p><strong>Wind:</strong> <span id="wind-speed">10</span> km/h</p>
+                    <p><strong>Wind Chill:</strong> <span id="wind-chill">N/A</span></p>
+                </div>
+            </section>  
+        </main> 
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="current-year"></span>
+             ϰ Paul Neo Ratshidi ϰ New Zealand
+        </p>
+
+        <p id="last-modified"></p>
+    </footer>
+    
+</body>
+</html>
