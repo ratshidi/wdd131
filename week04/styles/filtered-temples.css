@@ -1,0 +1,132 @@
+:root {
+    --primary-color: #1d3557;
+    --secondary-color: #f1f5f9;
+    --accent-color: #ffffff;
+    --accent2-color:#16273f;
+    --text-color: #1f2933;
+    --border-color: #cbd5e1;
+}
+
+* {
+    box-sizing: border-box;
+}   
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    text-align: center;
+    padding: 21px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.1rem;
+}
+
+nav {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    display: block;
+    padding: 12px 24px;
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+nav a[aria-current="page"] {
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 24px 15px;
+}
+
+main h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin: 0 0 21px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 21px;
+}
+
+.card {
+    background-color: var(--accent-color);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 16px;
+}
+
+.card-info h3 {
+    margin: 0 0 10px;
+    color: var(--primary-color);
+}
+
+.card-info p {
+    margin: 6px 0;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+@media screen and (min-width: 600px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    } 
+}
+
+@media screen and (min-width: 960px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

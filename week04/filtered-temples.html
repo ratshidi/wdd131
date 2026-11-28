@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Filterable temple pictures">
+    <meta name="author" content="Paul Neo Ratshidi">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles/filtered-temples.css">
+    <script src="scripts/filtered-temples.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1> Temple Album</h1>
+    </header>
+
+    <nav aria-label="Filters">
+        <ul>
+            <li><a href="#" data-filter="home" aria-current="page">Home</a></li>
+            <li><a href="#" data-filter="old">Old</a></li>
+            <li><a href="#" data-filter="new">New</a></li>
+            <li><a href="#" data-filter="large">Large</a></li>
+            <li><a href="#" data-filter="small">Small</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2 id="filter-title">Home</h2>
+        <div id="temple-cards" class="cards"></div>
+    </main>
+
+    <footer>
+        <p>
+            &copy;<span id="currentyear"></span>
+             ϰ Paul Neo Ratshidi ϰ
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+</html>
