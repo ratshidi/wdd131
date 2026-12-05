@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Confirmation that your product review was received.">
+  <meta name="author" content="Paul Neo Ratshidi">
+  <title>Review Received</title>
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/products.js" defer></script>
+  <script src="scripts/review.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Thank You!</h1>
+  </header>
+
+  <main>
+    <p>Your review has been received.</p>
+    <p class="count">Reviews completed so far: <strong id="reviewCount">0</strong></p>
+    <ul>
+      <li>Product: <span id="showProduct"></span></li>
+      <li>Rating (out of 5): <span id="showRating"></span></li>
+      <li>Date of installation: <span id="showDate"></span></li>
+      <li>Useful features: <span id="showFeatures"></span></li>
+      <li>Written review: <span id="showReview"></span></li>
+      <li>Name: <span id="showName"></span></li>
+    </ul>
+    <p><a href="form.html">Write another review</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Paul Neo Ratshidi &ndash; South Africa</p>
+    <p>Last Modification: <span id="lastModified"></span></p>
+  </footer>
+</body>
+</html>
