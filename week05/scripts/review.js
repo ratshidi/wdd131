@@ -22,6 +22,5 @@ document.querySelector("#showFeatures").textContent = params.getAll("features").
 document.querySelector("#showReview").textContent = params.get("writtenReview");
 document.querySelector("#showName").textContent = params.get("userName");
 
-
-document.querySelector("#year").textContent = new Date().getFullYear();
-document.querySelector("#lastModified").textContent = document.lastModified;
+document.querySelector("#currentyear").textContent = new Date().getFullYear();
+document.querySelector("#lastModified").textContent = `Last Modification: ${document.lastModified}`;

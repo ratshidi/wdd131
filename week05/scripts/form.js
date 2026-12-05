@@ -7,5 +7,5 @@ for (let i = 0; i < products.length; i++) {
   select.appendChild(option);
 }
 
-document.querySelector("#year").textContent = new Date().getFullYear();
-document.querySelector("#lastModified").textContent = document.lastModified;
+document.querySelector("#currentyear").textContent = new Date().getFullYear();
+document.querySelector("#lastModified").textContent = `Last Modification: ${document.lastModified}`;
